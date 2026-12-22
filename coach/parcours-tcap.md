@@ -1135,7 +1135,7 @@ L'avis du Chef Fab : Ouessant. Trente-quatre bornes de sentier, six cents mètre
 
 ---
 id: conquet-brest-tbm-envers
-nom: "Le Conquet → Brest, le TBM à l'envers (spécial Ben)"
+nom: "🎅 Le Conquet → Brest, le TBM à l'envers (spécial Ben)"
 lien: https://vincentchoqueuse.github.io/tcap-parcours/?id=conquet-brest-tbm-envers
 gpx: https://vincentchoqueuse.github.io/tcap-parcours/gpx/conquet-brest-tbm-envers.gpx
 type: Trail
@@ -1157,13 +1157,13 @@ variantes:
   - "Saint-Mathieu → Sainte-Anne 26 km" : 26.2 km, D+ 543 m, 2 h 48
 ---
 
-## Le Conquet → Brest, le TBM à l'envers (spécial Ben)
+## 🎅 Le Conquet → Brest, le TBM à l'envers (spécial Ben)
 
 Le Trail du Bout du Monde couru dans l'autre sens, de l'extrême ouest jusqu'aux portes de Brest, pour la sortie lancée par Ben Dhiman, vainqueur de l'UTMB. Tracé repris de la trace GPS du TBM57 du club. Trois départs, une seule arrivée à Sainte-Anne-du-Portzic. Depuis le parking des Blancs Sablons : tour de la presqu'île de Kermorvan jusqu'au phare, passerelle du Croaë, Le Conquet, corniche de Beg al Louarn et pointe Saint-Mathieu. Depuis Le Conquet : même chose sans Kermorvan. Depuis Saint-Mathieu : directement le GR34 vers l'est. Ensuite c'est le même sentier pour tout le monde, avec la mer à droite : les Rospects, Keryunan, Creac'h Meur, Bertheaume, la corniche de Plougonvelin, le Trez-Hir, Portez, Trégana, Déolen, le Minou, le Mengant, le Dellec et Sainte-Anne. Tracé en ligne, pas de ravitaillement : prévoir l'eau, à manger et une voiture (ou un copain motivé) pour le retour. Le D+ vient de l'altimètre de la montre lors du TBM.
 
 Montées principales : km 27.6→28.3 +43 m (6.2 %) ; km 30.3→30.9 +35 m (5.8 %) ; km 32.1→32.4 +31 m (12.3 %).
 
-L'avis du Chef Fab : Un vainqueur de l'UTMB qui débarque au bout du monde et qui invite tout le monde à courir avec lui : on n'allait pas lui laisser faire le TBM dans le bon sens, c'est trop facile. Alors on le retourne. Départ au bout du bout, à Kermorvan, la pointe la plus à l'ouest du continent, et on rentre vers Brest avec la mer à droite. Si la mer passe à gauche, c'est que tu es parti pour Ouessant, et là je ne peux plus rien pour toi. Là-bas, à Chamonix, ils ont des montagnes de quatre mille mètres. Nous, on a des marches de quarante centimètres, mais deux cents fois de suite, et la dernière est toujours plus haute que les autres. Trois départs au choix : les Blancs Sablons pour les braves, Le Conquet pour les raisonnables, Saint-Mathieu pour ceux qui viennent surtout pour la photo. Conseil du chef : fais la photo AVANT le départ. Après, tu ne verras plus que son dos, et pas longtemps. Pas de ravito : le kouign-amann, tu le portes, et tu le gardes loin des goélands. Penn ar Bed, ça veut dire « bout du monde ». Ce jour-là, ça voudra surtout dire « bout de tes cuisses ». Le syndicat a demandé une navette pour le retour. Pas la peine de demander à Ben, on connaît la réponse : il rentrera en courant. Yec'hed mat, et joyeux Noël en avance.
+L'avis du Chef Fab : Un vainqueur de l'UTMB qui débarque au bout du monde et qui invite tout le monde à courir avec lui : on n'allait pas lui laisser faire le TBM dans le bon sens, c'est trop facile. Alors on le retourne. Départ au bout du bout, à Kermorvan, la pointe la plus à l'ouest du continent, et on rentre vers Brest avec la mer à droite. Si la mer passe à gauche, c'est que tu es parti pour Ouessant, et là je ne peux plus rien pour toi. Là-bas, à Chamonix, ils ont des montagnes de quatre mille mètres. Nous, on a des marches de quarante centimètres, mais deux cents fois de suite, et la dernière est toujours plus haute que les autres. Trois départs au choix : les Blancs Sablons pour les braves, Le Conquet pour les raisonnables, Saint-Mathieu pour ceux qui viennent surtout pour la photo. Conseil du chef : fais la photo AVANT le départ. Après, tu ne verras plus que son dos, et pas longtemps. Pas de ravito : le kouign-amann, tu le portes, et tu le gardes loin des goélands. Penn ar Bed, ça veut dire « bout du monde ». Ce jour-là, ça voudra surtout dire « bout de tes cuisses ». Le syndicat a demandé une navette pour le retour. Pas la peine de demander à Ben, on connaît la réponse : il rentrera en courant. Tenue imposée : le bonnet du Père Noël. Ici, le bonnet rouge, c'est une tradition, et cette fois on ne s'en prend pas aux portiques, seulement à nos mollets. Celui qui passe à Sainte-Anne sans bonnet paie le chouchen. Yec'hed mat, et joyeux Noël en avance.
 
 
 ---
